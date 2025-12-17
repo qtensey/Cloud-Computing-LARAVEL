@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторія Патернів</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <video autoplay muted loop id="bg-video">
+        <source src="131737-751029905.mp4" type="video/mp4">
+        Ваш браузер не підтримує HTML5 відео.
+    </video>
+
+    <header class="site-header compact-header">
+        <div class="header-inner">
+            
+            <div class="header-left">
+                <div class="logo-symbol">🧿</div> 
+                <div class="logo-text">
+                    <span class="brand-name">ouden</span>
+                    <span class="brand-status">Online: Astral Plane</span>
+                </div>
+            </div>
+
+            <div class="header-right">
+    
+                <div class="header-search">
+                    <input type="text" id="globalSearchInput" placeholder="Знайти на сторінці...">
+                    <button id="globalSearchBtn" onclick="highlightSearch()">🔍</button>
+                </div>
+
+            </div>
+
+        </div>
+    </header>
+
+    <div class="main-container">
+        
+        <aside class="sidebar-left">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Головна</a></li>
+                    
+                    <li class="has-submenu">
+                        <a href="#">Плани Буття ➤</a>
+                        <ul class="submenu">
+                            <li><a href="#">Фізичний світ</a></li>
+                            <li><a href="#">Ефірний світ (Енергія)</a></li>
+                            <li><a href="#">Астральний світ (Емоції)</a></li>
+                            <li><a href="#">Ментальний світ (Думки)</a></li>
+                            <li><a href="#">Каузальний світ (Карма)</a></li>
+                            <li><a href="#">Буддхічний світ (Інтуїція)</a></li>
+                            <li><a href="#">Атмічний світ (Дух)</a></li>
+                            <li><a href="#">Монадичний світ (Іскра)</a></li>
+                            <li><a href="#">Аді (Божественний)</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="has-submenu">
+                        <a href="#">7 Чакр ➤</a>
+                        <ul class="submenu">
+                            <li><a href="#">🔴 Муладхара (Корінь)</a></li>
+                            <li><a href="#">🟠 Свадхістана (Сакральна)</a></li>
+                            <li><a href="#">🟡 Маніпура (Сонячне сплетіння)</a></li>
+                            <li><a href="#">🟢 Анахата (Серце)</a></li>
+                            <li><a href="#">🔵 Вішудха (Горло)</a></li>
+                            <li><a href="#">🧿 Аджна (Третє око)</a></li>
+                            <li><a href="#">🟣 Сахасрара (Корона)</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="aura.html">Аура та Енергія</a></li>
+                    <li><a href="gallery.html">Езотерична Галерея</a></li>
+                    <li><a href="search.html">Пошук Знань</a></li>
+                    <li><a href="patterns.html">Патерни </a></li>
+                    <li><a href="enter.html"> Вступ до Таємного Кола </a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="content">
+            
+            <section class="info-block">
+                <h3>1. Архів Таємниць (Module Pattern)</h3>
+                <p>Тут ми записуємо події в захищений "журнал", до якого немає прямого доступу ззовні.</p>
+                <div id="archive-output" style="font-family: monospace; color: #bca0dc;"></div>
+            </section>
+
+            <hr class="mystic-line">
+
+            <section>
+                <h3>2. Нумерологічний Калькулятор (IIFE + Strategy)</h3>
+                <p>Введіть дату народження (DD.MM.YYYY):</p>
+                <input type="text" id="birthDate" placeholder="24.08.1991">
+                
+                <div style="margin-top: 10px;">
+                    <label style="color: #ffd700;">Оберіть школу (Стратегія):</label>
+                    <select id="strategySelect">
+                        <option value="western">Західна (Сума цифр)</option>
+                        <option value="vedic">Ведична (Тільки день)</option>
+                    </select>
+                </div>
+                
+                <button id="calcBtn" class="submit-btn" style="margin-top: 10px; width: auto;">🔮 Обчислити Долю</button>
+                <p id="numResult" style="font-size: 1.2em; font-weight: bold; margin-top: 10px;"></p>
+            </section>
+
+            <hr class="mystic-line">
+
+            <section>
+                <h3>3. Магічний Ритуал (Observer Pattern)</h3>
+                <p>Натисніть кнопку, щоб вивільнити енергію. Усі підписані "адепти" (елементи інтерфейсу) зреагують.</p>
+                
+                <button id="ritualBtn" class="submit-btn">⚡ Провести Ритуал</button>
+                
+                <div style="display: flex; gap: 20px; margin-top: 20px;">
+                    <div id="observer1" style="border: 1px solid #fff; padding: 10px; flex: 1;">Сфера 1: Очікування...</div>
+                    <div id="observer2" style="border: 1px solid #fff; padding: 10px; flex: 1;">Сфера 2: Очікування...</div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            
+            <div class="footer-col">
+                <h3>ouden</h3>
+                <p class="footer-desc">
+                    Інтернет-портал для тих, хто шукає істину за межами фізичного світу. 
+                    Ми досліджуємо енергії, чакри та таємні знання стародавніх.
+                </p>
+                <p class="mystic-quote">"Omnia in Uno — Все в Одному"</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Карта Порталу</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">🏠 Головна Зала</a></li>
+                    <li><a href="aura.html">✨ Аура та Енергія</a></li>
+                    <li><a href="gallery.html">👁️ Галерея Артефактів</a></li>
+                    <li><a href="search.html">🔍 Пошук Знань</a></li>
+                    <li><a href="patterns.html">🧪 Лабораторія</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Зв'язок з Майстрами</h4>
+                <ul class="contact-list">
+                    <li>📧 <a href="mailto:oracle@universe.com">oracle@universe.com</a></li>
+                    <li>📍 Локація: 3-й рівень Астралу</li>
+                    <li>📞 Телепатія: 7-й канал</li>
+                </ul>
+                
+                <div class="social-icons">
+                    <a href="#" title="Telegram">✈️</a>
+                    <a href="#" title="Instagram">📸</a>
+                    <a href="#" title="YouTube">▶️</a>
+                    <a href="#" title="Discord">👾</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2023 ouden. Усі права захищені магічним колом.</p>
+            <p><a href="#">Політика Конфіденційності</a> | <a href="#">Правила Ордену</a></p>
+        </div>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+    <script src="patterns.js"></script>
+</body>
+</html>

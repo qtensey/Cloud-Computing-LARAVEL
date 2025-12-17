@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Містична Галерея</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <video autoplay muted loop id="bg-video">
+        <source src="131737-751029905.mp4" type="video/mp4">
+        Ваш браузер не підтримує HTML5 відео.
+    </video>
+
+    <header class="site-header compact-header">
+        <div class="header-inner">
+            
+            <div class="header-left">
+                <div class="logo-symbol">🧿</div> 
+                <div class="logo-text">
+                    <span class="brand-name">ouden</span>
+                    <span class="brand-status">Online: Astral Plane</span>
+                </div>
+            </div>
+
+            <div class="header-right">
+    
+                <div class="header-search">
+                    <input type="text" id="globalSearchInput" placeholder="Знайти на сторінці...">
+                    <button id="globalSearchBtn" onclick="highlightSearch()">🔍</button>
+                </div>
+
+            </div>
+
+        </div>
+    </header>
+
+    <div class="main-container">
+        
+        <aside class="sidebar-left">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Головна</a></li>
+                    
+                    <li class="has-submenu">
+                        <a href="#">Плани Буття ➤</a>
+                        <ul class="submenu">
+                            <li><a href="#">Фізичний світ</a></li>
+                            <li><a href="#">Ефірний світ (Енергія)</a></li>
+                            <li><a href="#">Астральний світ (Емоції)</a></li>
+                            <li><a href="#">Ментальний світ (Думки)</a></li>
+                            <li><a href="#">Каузальний світ (Карма)</a></li>
+                            <li><a href="#">Буддхічний світ (Інтуїція)</a></li>
+                            <li><a href="#">Атмічний світ (Дух)</a></li>
+                            <li><a href="#">Монадичний світ (Іскра)</a></li>
+                            <li><a href="#">Аді (Божественний)</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="has-submenu">
+                        <a href="#">7 Чакр ➤</a>
+                        <ul class="submenu">
+                            <li><a href="#">🔴 Муладхара (Корінь)</a></li>
+                            <li><a href="#">🟠 Свадхістана (Сакральна)</a></li>
+                            <li><a href="#">🟡 Маніпура (Сонячне сплетіння)</a></li>
+                            <li><a href="#">🟢 Анахата (Серце)</a></li>
+                            <li><a href="#">🔵 Вішудха (Горло)</a></li>
+                            <li><a href="#">🧿 Аджна (Третє око)</a></li>
+                            <li><a href="#">🟣 Сахасрара (Корона)</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="aura.html">Аура та Енергія</a></li>
+                    <li><a href="gallery.html">Езотерична Галерея</a></li>
+                    <li><a href="search.html">Пошук Знань</a></li>
+                    <li><a href="patterns.html">Патерни </a></li>
+                    <li><a href="enter.html"> Вступ до Таємного Кола </a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <h2>Архів Зображень</h2>
+            <p>Споглядання сакральних символів допомагає налаштувати свідомість на потрібну частоту.</p>
+            
+            <hr class="mystic-line">
+
+            <div class="gallery-grid">
+                
+                <div class="gallery-item">
+                    <img src="https://placehold.co/300x200/1a0e29/ffd700?text=Sacred+Geometry" alt="Сакральна Геометрія">
+                    <div class="caption">Сакральна Геометрія</div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://placehold.co/300x200/2e003e/fff?text=Tarot+Cards" alt="Карти Таро">
+                    <div class="caption">Стародавнє Таро</div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://placehold.co/300x200/000/00ff00?text=Runes" alt="Руни">
+                    <div class="caption">Магія Рун</div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://placehold.co/300x200/4b0082/fff?text=Crystal" alt="Кристали">
+                    <div class="caption">Енергія Кристалів</div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://placehold.co/300x200/111/ff4500?text=Alchemy" alt="Алхімія">
+                    <div class="caption">Алхімічне Коло</div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://placehold.co/300x200/0f0518/bca0dc?text=Meditation" alt="Медитація">
+                    <div class="caption">Стан Дзен</div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            
+            <div class="footer-col">
+                <h3>ouden</h3>
+                <p class="footer-desc">
+                    Інтернет-портал для тих, хто шукає істину за межами фізичного світу. 
+                    Ми досліджуємо енергії, чакри та таємні знання стародавніх.
+                </p>
+                <p class="mystic-quote">"Omnia in Uno — Все в Одному"</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Карта Порталу</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">🏠 Головна Зала</a></li>
+                    <li><a href="aura.html">✨ Аура та Енергія</a></li>
+                    <li><a href="gallery.html">👁️ Галерея Артефактів</a></li>
+                    <li><a href="search.html">🔍 Пошук Знань</a></li>
+                    <li><a href="patterns.html">🧪 Лабораторія</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Зв'язок з Майстрами</h4>
+                <ul class="contact-list">
+                    <li>📧 <a href="mailto:oracle@universe.com">oracle@universe.com</a></li>
+                    <li>📍 Локація: 3-й рівень Астралу</li>
+                    <li>📞 Телепатія: 7-й канал</li>
+                </ul>
+                
+                <div class="social-icons">
+                    <a href="#" title="Telegram">✈️</a>
+                    <a href="#" title="Instagram">📸</a>
+                    <a href="#" title="YouTube">▶️</a>
+                    <a href="#" title="Discord">👾</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2023 ouden. Усі права захищені магічним колом.</p>
+            <p><a href="#">Політика Конфіденційності</a> | <a href="#">Правила Ордену</a></p>
+        </div>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

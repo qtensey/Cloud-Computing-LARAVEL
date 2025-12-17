@@ -1,0 +1,687 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Montserrat:wght@300;400&display=swap');
+
+body, h1, h2, h3, h4, p, ul {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#bg-video {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%; 
+    min-height: 100%;
+    width: auto; 
+    height: auto;
+    z-index: -100;
+    object-fit: cover;
+    filter: brightness(60%);
+}
+
+body {
+    background-color: #0f0518;
+    color: #e0e0e0;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* --- КОМПАКТНА ШАПКА (HEADER) --- */
+.site-header.compact-header {
+    width: 100%;
+    background: rgba(15, 5, 24, 0.593);
+    border-bottom: 1px solid #2e1a47;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    position: sticky; 
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(5px);
+    padding: 0; 
+}
+
+.header-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    padding: 0 20px;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-symbol {
+    font-size: 2em;
+    animation: slowSpin 10s linear infinite;
+    cursor: default;
+}
+
+@keyframes slowSpin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4em;
+    color: #ffd700;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    line-height: 1;
+}
+
+.brand-status {
+    font-size: 0.7em;
+    color: #00ff00;
+    text-shadow: 0 0 5px #00ff00;
+    margin-top: 3px;
+    font-family: monospace;
+}
+
+.secret-btn {
+    text-decoration: none;
+    color: #e0e0e0;
+    border: 1px solid #4b0082;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.9em;
+    background: linear-gradient(90deg, transparent 0%, rgba(75, 0, 130, 0.3) 100%);
+    transition: all 0.4s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.secret-btn .btn-icon {
+    font-size: 1.2em;
+}
+
+.secret-btn:hover {
+    border-color: #ffd700;
+    color: #ffd700;
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.3); /* Золоте світіння */
+    background-color: rgba(75, 0, 130, 0.6);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+    .site-header.compact-header {
+        padding: 10px 15px;
+    }
+    .brand-name {
+        font-size: 1.1em;
+    }
+    .brand-status {
+        display: none;
+    }
+    .secret-btn {
+        padding: 6px 12px;
+        font-size: 0.8em;
+    }
+    .secret-btn .btn-icon {
+        display: none;
+    }
+}
+
+/* --- КОНТЕЙНЕР --- */
+.main-container {
+    display: flex;
+    flex: 1;
+    max-width: 1200px;
+    margin: 30px auto;
+    width: 90%;
+    background-color: rgba(15, 5, 24, 0.593);
+    border: 1px solid #2e1a47;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* --- САЙДБАР (МЕНЮ) --- */
+.sidebar-left {
+    width: 280px;
+    background-color: #1a0e2935;
+    padding: 30px 20px;
+    border-right: 1px solid #2e1a47;
+}
+
+.sidebar-left ul {
+    list-style-type: none;
+}
+
+.sidebar-left li {
+    margin-bottom: 15px;
+}
+
+.sidebar-left a {
+    position: relative;
+    text-decoration: none;
+    color: #bca0dc;
+    display: block;
+    padding: 12px 15px;
+    border: none; 
+    background-color: transparent; 
+    transition: color 0.3s ease;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2em;
+}
+
+.sidebar-left a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background-color: #ffd700;
+    box-shadow: 0 0 10px #ffd700;
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 0.4s ease;
+}
+
+.sidebar-left a:hover {
+    color: #ffd700;
+    box-shadow: none;
+    transform: translateX(0px);
+}
+
+.sidebar-left a:hover::after {
+    transform: scaleX(1);
+}
+
+.sidebar-left a[style*="color: #ffd700"]::after {
+    transform: scaleX(1);
+}
+
+.content {
+    flex: 1;
+    padding: 40px;
+    line-height: 1.6;
+}
+
+.content h2 {
+    font-family: 'Cormorant Garamond', serif;
+    color: #ffd700;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+/* === КАСКАДНЕ МЕНЮ === */
+
+.sidebar-left li {
+    position: relative;
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    left: 100%;
+    top: 0;
+    width: 220px;
+    background-color: #1a0e29c3;
+    border: 1px solid #ffd700;
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.3);
+    z-index: 1000;
+    border-radius: 0 8px 8px 8px;
+}
+
+.submenu li {
+    margin: 0;
+}
+
+.submenu a {
+    font-size: 1em;
+    color: #e0e0e0;
+    border: none;
+    border-bottom: 1px solid #4b0082;
+}
+
+.submenu a:hover {
+    background-color: #4b0082;
+    transform: none;
+}
+
+.sidebar-left li:hover > .submenu {
+    display: block;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateX(-10px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+/* === ЛАБОРАТОРНА 3: ФОРМИ === */
+
+.mystic-form {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: rgba(26, 14, 41, 0.8); /* Напівпрозорий фон */
+    border: 1px solid #4b0082;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #ffd700;
+    font-weight: bold;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1em;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    background-color: #0f0518;
+    border: 1px solid #4b0082;
+    color: #e0e0e0;
+    border-radius: 4px;
+    font-family: 'Montserrat', sans-serif;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #ffd700;
+    box-shadow: 0 0 8px rgba(255, 215, 0, 0.3);
+}
+
+/* ВАЛІДАЦІЯ CSS (Вимога викладача) */
+/* Якщо поле заповнене правильно - зеленувата рамка */
+input:valid {
+    border-right: 3px solid #00ff00;
+}
+/* Якщо поле заповнене неправильно - червона рамка */
+input:invalid:not(:placeholder-shown) {
+    border-right: 3px solid #ff0000;
+}
+
+.radio-group label {
+    display: inline-block;
+    margin-right: 15px;
+    font-weight: normal;
+    color: #bca0dc;
+    cursor: pointer;
+}
+
+.checkbox-wrapper {
+    font-size: 0.9em;
+    color: #bca0dc;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(45deg, #4b0082, #800080);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.2em;
+    font-family: 'Cormorant Garamond', serif;
+    cursor: pointer;
+    transition: 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.submit-btn:hover {
+    background: linear-gradient(45deg, #ffd700, #daa520);
+    color: #000;
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+}
+
+/* Стиль для помилки, яку додає JavaScript (Пункт 6) */
+.error-border {
+    border: 2px solid #ff3333 !important;
+    box-shadow: 0 0 10px rgba(255, 0, 0, 0.5);
+    background-color: #2a0000;
+}
+
+/* === ПОШУК === */
+
+.search-panel {
+    background-color: rgba(26, 14, 41, 0.6);
+    padding: 20px;
+    border: 1px solid #4b0082;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+#searchInput {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    background-color: #0f0518;
+    border: 1px solid #bca0dc;
+    color: #fff;
+    font-size: 1.1em;
+}
+
+.search-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.search-buttons button {
+    flex: 1;
+    padding: 8px;
+    cursor: pointer;
+    background: #2e1a47;
+    color: #ffd700;
+    border: 1px solid #4b0082;
+    transition: 0.3s;
+}
+
+.search-buttons button:hover {
+    background: #4b0082;
+    box-shadow: 0 0 10px #ffd700;
+}
+
+.highlight {
+    background-color: #ffd700;
+    color: #000;
+    font-weight: bold;
+    padding: 2px 4px;
+    border-radius: 3px;
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.8);
+    animation: glow 1.5s infinite alternate;
+}
+
+@keyframes glow {
+    from { box-shadow: 0 0 5px #ffd700; }
+    to { box-shadow: 0 0 20px #ff4500; }
+}
+
+/* === ГАЛЕРЕЯ === */
+
+.gallery-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.gallery-item {
+    background-color: #1a0e29;
+    border: 1px solid #4b0082;
+    padding: 10px;
+    border-radius: 8px;
+    width: 300px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid #2e1a47;
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(138, 43, 226, 0.4);
+    border-color: #ffd700;
+}
+
+.caption {
+    text-align: center;
+    margin-top: 10px;
+    color: #bca0dc;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1em;
+}
+
+/* === РОЗШИРЕНИЙ ФУТЕР === */
+
+.site-footer {
+    background-color: rgba(15, 5, 24, 0.593);
+    color: #bca0dc;
+    border-top: 1px solid #2e1a47;
+    margin-top: auto;
+    padding-top: 40px;
+    font-size: 0.95em;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 250px;
+    margin-bottom: 20px;
+}
+
+.footer-col h3 {
+    font-family: 'Cormorant Garamond', serif;
+    color: #ffd700;
+    font-size: 1.8em;
+    margin-bottom: 15px;
+}
+
+.footer-col h4 {
+    color: #fff;
+    border-bottom: 1px solid #4b0082;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+    display: inline-block;
+}
+
+.footer-desc {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.mystic-quote {
+    font-style: italic;
+    color: #ffd700;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+/* Списки посилань */
+.footer-links, .contact-list {
+    list-style: none;
+}
+
+.footer-links li, .contact-list li {
+    margin-bottom: 10px;
+}
+
+.footer-links a, .contact-list a {
+    color: #bca0dc;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover, .contact-list a:hover {
+    color: #ffd700;
+    padding-left: 5px;
+}
+
+.social-icons {
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    text-decoration: none;
+    font-size: 1.5em;
+    transition: 0.3s;
+    filter: grayscale(100%);
+}
+
+.social-icons a:hover {
+    filter: grayscale(0%);
+    transform: scale(1.2);
+}
+
+.footer-bottom {
+    background-color: #05010a;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    border-top: 1px solid #1a0e29;
+    font-size: 0.85em;
+}
+
+.footer-bottom p {
+    margin: 5px 0;
+}
+
+.footer-bottom a {
+    color: #666;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+.footer-bottom a:hover {
+    color: #ffd700;
+}
+
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .footer-links a:hover {
+        padding-left: 0;
+    }
+}
+
+/* === ПОШУК У ХЕДЕРІ === */
+
+.header-search {
+    display: flex;
+    align-items: center;
+    margin-right: 15px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 2px 10px;
+    border: 1px solid #4b0082;
+    transition: 0.3s;
+}
+
+.header-search:hover, 
+.header-search:focus-within {
+    border-color: #ffd700;
+    background: rgba(0, 0, 0, 0.5);
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.2);
+}
+
+.header-search input {
+    background: transparent;
+    border: none;
+    color: #ffd700;
+    padding: 5px;
+    width: 150px;
+    outline: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.9em;
+}
+
+.header-search input::placeholder {
+    color: #bca0dc;
+    opacity: 0.7;
+}
+
+.header-search button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: 0.2s;
+    color: #e0e0e0;
+}
+
+.header-search button:hover {
+    transform: scale(1.2);
+    text-shadow: 0 0 5px #ffd700;
+}
+
+@media (max-width: 768px) {
+    .header-search input {
+        width: 80px;
+    }
+    .header-search {
+        margin-right: 5px;
+    }
+}
+
+/* === СТИЛІ ДЛЯ СТОРІНКИ ПЛАНІВ (plans.html) === */
+
+.plane-card {
+    background-color: rgba(20, 10, 30, 0.8);
+    border: 1px solid #4b0082;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.plane-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(75, 0, 130, 0.4);
+    border-color: #ffd700;
+}
+
+.plane-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-bottom: 1px solid #2e1a47;
+}
+
+.plane-info {
+    padding: 20px;
+}
+
+.plane-info h3 {
+    color: #ffd700;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    border-bottom: 1px solid rgba(255, 215, 0, 0.2);
+    padding-bottom: 5px;
+    display: inline-block;
+}
+
+.plane-info p {
+    color: #d1c4e9;
+    line-height: 1.6;
+    font-size: 1em;
+}
